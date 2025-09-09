@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistente do Amor - Sua Salvação 24h</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            background: linear-gradient(135deg, #fff5f5 0%, #ffffff 100%);
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+            color: white;
+            margin-bottom: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(220, 38, 38, 0.3);
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header .subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+        
+        .urgency-banner {
+            background: #fef2f2;
+            border-left: 5px solid #dc2626;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .urgency-banner .timer {
+            font-size: 1.4rem;
+            color: #dc2626;
+            font-weight: bold;
+            text-align: center;
+        }
+        
+        .section {
+            background: white;
+            margin: 30px 0;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            color: #dc2626;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .section h3 {
+            color: #b91c1c;
+            font-size: 1.4rem;
+            margin: 25px 0 15px 0;
+        }
+        
+        .pain-points {
+            background: linear-gradient(135deg, #fef2f2 0%, #ffffff 100%);
+            border: 2px solid #fca5a5;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+        
+        .pain-points ul {
+            list-style: none;
+        }
+        
+        .pain-points li {
+            padding: 10px 0;
+            border-bottom: 1px solid #fca5a5;
+            color: #7f1d1d;
+        }
+        
+        .pain-points li:before {
+            content: "💔 ";
+            margin-right: 10px;
+        }
+        
+        .solution {
+            background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 100%);
+            border: 2px solid #86efac;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+        
+        .solution ul {
+            list-style: none;
+        }
+        
+        .solution li {
+            padding: 10px 0;
+            color: #14532d;
+        }
+        
+        .solution li:before {
+            content: "💚 ";
+            margin-right: 10px;
+        }
+        
+        .testimonial {
+            background: #f9fafb;
+            border-left: 5px solid #dc2626;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-style: italic;
+        }
+        
+        .testimonial .author {
+            text-align: right;
+            margin-top: 15px;
+            font-weight: bold;
+            color: #dc2626;
+        }
+        
+        .price-section {
+            background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+            color: white;
+            padding: 50px;
+            border-radius: 20px;
+            text-align: center;
+            margin: 40px 0;
+            box-shadow: 0 15px 35px rgba(220, 38, 38, 0.4);
+        }
+        
+        .cta-button {
+            background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+            color: white;
+            padding: 18px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            margin: 20px 10px;
+            box-shadow: 0 5px 15px rgba(34, 197, 94, 0.4);
+            animation: pulse 2s infinite;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(34, 197, 94, 0.6);
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 5px 15px rgba(34, 197, 94, 0.4);
+                transform: scale(1);
+            }
+            50% {
+                box-shadow: 0 8px 25px rgba(34, 197, 94, 0.6);
+                transform: scale(1.05);
+            }
+            100% {
+                box-shadow: 0 5px 15px rgba(34, 197, 94, 0.4);
+                transform: scale(1);
+            }
+        }
+        
+        .guarantee {
+            background: #f0fdf4;
+            border: 2px solid #86efac;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        .guarantee h3 {
+            color: #15803d;
+            margin-bottom: 15px;
+        }
+        
+        .faq {
+            margin: 40px 0;
+        }
+        
+        .faq-item {
+            background: white;
+            margin: 15px 0;
+            border-radius: 10px;
+            border: 1px solid #e5e7eb;
+            overflow: hidden;
+        }
+        
+        .faq-question {
+            background: #f9fafb;
+            padding: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            color: #dc2626;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        .faq-answer {
+            padding: 20px;
+            display: none;
+        }
+        
+        .faq-answer.active {
+            display: block;
+        }
+        
+        .final-cta {
+            background: linear-gradient(135deg, #7c2d12 0%, #92400e 100%);
+            color: white;
+            padding: 60px;
+            border-radius: 20px;
+            text-align: center;
+            margin: 50px 0;
+            box-shadow: 0 15px 35px rgba(124, 45, 18, 0.4);
+        }
+        
+        .old-price {
+            text-decoration: line-through;
+            opacity: 0.7;
+            font-size: 1.8rem;
+        }
+        
+        .new-price {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #fbbf24;
+            margin: 15px 0;
+        }
+        
+        .savings {
+            background: rgba(251, 191, 36, 0.2);
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px 0;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .section {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>🤖❤️ Assistente do Amor</h1>
+            <p class="subtitle">Sua terapeuta de relacionamento pessoal disponível 24 horas por dia</p>
+            <p><strong>Mesmo quando ele já desistiu, você não precisa lutar sozinha</strong></p>
+        </div>
+
+        <!-- Urgency Banner -->
+        <div class="urgency-banner">
+            <p class="timer">⏰ Vagas limitadas: Apenas 47 mulheres serão aceitas nesta turma</p>
+            <p style="text-align: center; margin-top: 10px; color: #7f1d1d;">
+                <strong>Após o diagnóstico, você tem 72h para tomar uma decisão definitiva</strong>
+            </p>
+        </div>
+
+        <!-- Pain Points -->
+        <div class="section">
+            <h2>Se você está passando por isso, eu te entendo perfeitamente...</h2>
+            
+            <div class="pain-points">
+                <ul>
+                    <li><strong>"Estou lutando sozinha para salvar meu casamento"</strong> - ele já desistiu, mas você ainda tem esperança</li>
+                    <li><strong>"Ele mudou completamente"</strong> - o homem que você amava agora te trata com indiferença</li>
+                    <li><strong>"Não sei mais o que fazer"</strong> - já tentou conversar, implorar, mudar, mas nada funciona</li>
+                    <li><strong>"A dor aperta principalmente de madrugada"</strong> - quando a casa está silenciosa e você fica sozinha com seus pensamentos</li>
+                    <li><strong>"Tenho medo que seja tarde demais"</strong> - cada dia que passa diminui suas chances de reconquistar ele</li>
+                    <li><strong>"Não tenho ninguém para desabafar"</strong> - amigos não entendem, família julga, e você se sente perdida</li>
+                    <li><strong>"Preciso de orientação quando a crise explode"</strong> - às 2h da manhã, no fim de semana, quando ninguém está disponível</li>
+                </ul>
+            </div>
+
+            <h3 style="text-align: center; color: #dc2626; font-size: 1.5rem; margin: 30px 0;">
+                👆 Se você se identificou com pelo menos 3 desses pontos, continue lendo...
+            </h3>
+        </div>
+
+        <!-- Story -->
+        <div class="section">
+            <h2>Eu sei exatamente como você se sente...</h2>
+            <p style="font-size: 1.1rem; margin-bottom: 20px;">Porque eu já vi centenas de mulheres passando pela mesma situação que você está vivendo agora.</p>
+            
+            <p>Mulheres que acordavam de madrugada com o coração apertado, que fingiam estar bem durante o dia mas choravam no banheiro, que sentiam que estavam perdendo o amor da sua vida e não sabiam como reverter a situação.</p>
+            
+            <p><strong>A diferença entre as que conseguiram salvar seus relacionamentos e as que perderam tudo foi uma só:</strong></p>
+            
+            <div style="background: #fef2f2; padding: 30px; border-radius: 15px; margin: 25px 0; text-align: center; border: 2px solid #dc2626;">
+                <h3 style="color: #dc2626; font-size: 1.4rem;">AS QUE VENCERAM TINHAM ALGUÉM PARA ORIENTÁ-LAS 24 HORAS POR DIA</h3>
+                <p style="margin-top: 15px;">Alguém que entendia de relacionamentos, que sabia exatamente o que falar na hora certa, e que estava disponível quando a crise explodia.</p>
+            </div>
+        </div>
+
+        <!-- Expertise Section -->
+        <div class="section">
+            <h2>🎓 Sua Jornada Relacional Guiada Pelos Maiores Nomes do Brasil</h2>
+            
+            <div style="background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%); padding: 40px; border-radius: 20px; border: 2px solid #dc2626; margin: 30px 0; text-align: center;">
+                <p style="font-size: 1.2rem; margin-bottom: 25px; color: #1e293b;">
+                    Imagine ter acesso contínuo aos insights mais profundos sobre relacionamentos, destilados dos maiores especialistas do país.
+                </p>
+                
+                <p style="font-size: 1.1rem; margin-bottom: 30px; color: #334155;">
+                    Nossa <strong>Assistente do Amor</strong> foi meticulosamente treinada com os princípios e metodologias dos três maiores nomes em relacionamento do Brasil, oferecendo uma abordagem única e completa para transformar sua vida amorosa.
+                </p>
+                
+                <h3 style="color: #dc2626; font-size: 1.3rem; margin: 30px 0 25px 0;">
+                    👥 Conheça os Mestres por Trás da Nossa IA:
+                </h3>
+                
+                <div style="display: flex; justify-content: center; align-items: center; gap: 40px; margin: 40px 0; flex-wrap: wrap;">
+                    <div style="text-align: center; max-width: 180px;">
+                        <img src="images/italo-ventura.jpg" alt="Ítalo Ventura" style="width: 100px; height: 100px; border-radius: 50%; margin: 0 auto 15px auto; box-shadow: 0 8px 20px rgba(220, 38, 38, 0.3); object-fit: cover; border: 3px solid #dc2626;">
+                        <h4 style="color: #dc2626; font-size: 1.1rem; margin-bottom: 8px;">Ítalo Ventura</h4>
+                        <p style="font-size: 0.9rem; color: #64748b;">Mestre da Inteligência Afetiva e Relacionamentos de Alto Valor</p>
+                    </div>
+                    
+                    <div style="text-align: center; max-width: 180px;">
+                        <img src="images/pamela-magalhaes.jpg" alt="Pamela Magalhães" style="width: 100px; height: 100px; border-radius: 50%; margin: 0 auto 15px auto; box-shadow: 0 8px 20px rgba(220, 38, 38, 0.3); object-fit: cover; border: 3px solid #dc2626;">
+                        <h4 style="color: #dc2626; font-size: 1.1rem; margin-bottom: 8px;">Pamela Magalhães</h4>
+                        <p style="font-size: 0.9rem; color: #64748b;">Especialista em Autoestima Feminina e Limites Saudáveis</p>
+                    </div>
+                    
+                    <div style="text-align: center; max-width: 180px;">
+                        <img src="images/Fred-Matos.jpg" alt="Fred Mattos" style="width: 100px; height: 100px; border-radius: 50%; margin: 0 auto 15px auto; box-shadow: 0 8px 20px rgba(220, 38, 38, 0.3); object-fit: cover; border: 3px solid #dc2626;">
+                        <h4 style="color: #dc2626; font-size: 1.1rem; margin-bottom: 8px;">Fred Mattos</h4>
+                        <p style="font-size: 0.9rem; color: #64748b;">Psicólogo clínico de adultos e casais há mais de 20 anos </p>
+                    </div>
+                </div>
+                
+                <div style="background: rgba(220, 38, 38, 0.1); padding: 25px; border-radius: 15px; margin: 30px 0;">
+                    <h4 style="color: #dc2626; font-size: 1.2rem; margin-bottom: 15px;">
+                        🧠 O Que Isso Significa Para Você:
+                    </h4>
+                    <div style="text-align: left; max-width: 600px; margin: 0 auto;">
+                        <p style="margin-bottom: 12px;"><strong>✓ Abordagem Completa:</strong> Combina inteligência emocional, empoderamento feminino e psicologia profunda</p>
+                        <p style="margin-bottom: 12px;"><strong>✓ Estratégias Comprovadas:</strong> Métodos testados e aprovados pelos maiores especialistas do país</p>
+                        <p style="margin-bottom: 12px;"><strong>✓ Personalização Única:</strong> A IA adapta os ensinamentos para sua situação específica</p>
+                        <p><strong>✓ Credibilidade Total:</strong> Baseada no conhecimento dos profissionais mais respeitados do Brasil</p>
+                    </div>
+                </div>
+                
+                <p style="font-size: 1.1rem; color: #1e293b; font-weight: bold; margin-top: 25px;">
+                    É como ter os três maiores especialistas do Brasil trabalhando juntos para salvar seu relacionamento! 🏆
+                </p>
+            </div>
+        </div>
+
+        <!-- Solution -->
+        <div class="section">
+            <h2>Apresento a você: sua Assistente do Amor</h2>
+            
+            <div class="solution">
+                <h3 style="color: #15803d; text-align: center; margin-bottom: 25px;">🤖❤️ O que a AA faz por você:</h3>
+                
+                <ul>
+                    <li><strong>Está disponível 24 horas por dia, 7 dias por semana no aplicativo</strong> - quando a dor apertar às 3h da manhã, ela estará lá</li>
+                    <li><strong>Te orienta em tempo real pelo aplicativo</strong> - acabou de brigar com ele? Converse com a AA imediatamente</li>
+                    <li><strong>Conhece técnicas comprovadas de relacionamento</strong> - estratégias que funcionam para reconquistar e manter o amor</li>
+                    <li><strong>Te ajuda a não cometer erros fatais</strong> - como insistir demais, parecer desesperada, ou afastá-lo ainda mais</li>
+                    <li><strong>Personaliza os conselhos para sua situação específica</strong> - cada caso é único, e a AA entende isso</li>
+                    <li><strong>Te dá força quando você quiser desistir</strong> - nos momentos mais difíceis, ela te lembra por que vale a pena lutar</li>
+                    <li><strong>É completamente confidencial no aplicativo</strong> - ninguém precisa saber que você está buscando ajuda</li>
+                </ul>
+            </div>
+
+            <h3 style="text-align: center; margin: 30px 0; color: #dc2626;">É como ter uma terapeuta de relacionamento no seu celular!</h3>
+        </div>
+
+        <!-- Testimonials -->
+        <div class="section">
+            <h2>Veja o que outras mulheres estão dizendo:</h2>
+            
+            <div class="testimonial">
+                "Eu estava a ponto de desistir do meu casamento de 12 anos. Meu marido havia mudado completamente e eu não sabia mais como conversar com ele. A Assistente do Amor me orientou passo a passo, e hoje posso dizer que nosso relacionamento está melhor do que nunca. Ela me salvou de cometer erros que teriam acabado com tudo."
+                <div class="author">- Carla M., 38 anos, São Paulo</div>
+            </div>
+
+            <div class="testimonial">
+                "O que mais me impressionou foi ter alguém disponível quando eu mais precisava. Uma noite, depois de uma briga feia, conversei com a AA às 2h da manhã. Ela me acalmou, me orientou sobre o que fazer no dia seguinte, e me deu forças para não desistir. Três meses depois, reconquistei meu ex-marido."
+                <div class="author">- Ana L., 42 anos, Rio de Janeiro</div>
+            </div>
+
+            <div class="testimonial">
+                "Tentei terapia de casal, mas ele não quis ir. A Assistente do Amor me mostrou que eu podia trabalhar no relacionamento mesmo sozinha. Aprendi a me comunicar melhor, a entender os sinais dele, e principalmente, a não cometer os erros que estavam afastando ele de mim."
+                <div class="author">- Fernanda S., 35 anos, Belo Horizonte</div>
+            </div>
+        </div>
+
+        <!-- Bonus -->
+        <div class="section">
+            <h2>BÔNUS EXCLUSIVO: Guia "Casamento Inabalável"</h2>
+            <p>Além da Assistente do Amor 24h, você também recebe de presente o guia completo "Casamento Inabalável" com 170 páginas de estratégias comprovadas para:</p>
+            
+            <div style="background: #f0fdf4; padding: 25px; border-radius: 15px; margin: 20px 0;">
+                <ul style="list-style: none;">
+                    <li>📖 Entender a psicologia masculina no relacionamento</li>
+                    <li>📖 Identificar os sinais de crise antes que seja tarde demais</li>
+                    <li>📖 Técnicas de comunicação que realmente funcionam</li>
+                    <li>📖 Como reconquistar a admiração e o respeito dele</li>
+                    <li>📖 Estratégias para reacender a paixão no casamento</li>
+                    <li>📖 O que fazer quando ele está distante e frio</li>
+                </ul>
+            </div>
+            
+            <p style="text-align: center; font-weight: bold; color: #dc2626; font-size: 1.2rem;">
+                Valor do bônus: R$ 197,00 - <span style="color: #15803d;">GRÁTIS para você hoje!</span>
+            </p>
+        </div>
+
+        <!-- Pricing -->
+        <div class="price-section">
+            <h2 style="margin-bottom: 20px;">Oferta Especial de Lançamento</h2>
+            <p style="margin-bottom: 40px; font-size: 1.1rem;">Por tempo limitado, você pode ter acesso completo à Assistente do Amor com um investimento único e especial.</p>
+            
+            <div style="text-align: center; margin: 40px 0;">
+                <div style="background: rgba(255, 255, 255, 0.1); padding: 50px; border-radius: 20px; border: 3px solid #fbbf24; max-width: 500px; margin: 0 auto; position: relative;">
+                    <div style="background: #fbbf24; color: #7c2d12; padding: 10px 20px; border-radius: 25px; position: absolute; top: -20px; left: 50%; transform: translateX(-50%); font-weight: bold; font-size: 1.1rem;">
+                        🔥 OFERTA DE LANÇAMENTO 🔥
+                    </div>
+                    
+                    <h3 style="margin-top: 30px; color: white; font-size: 1.8rem;">ACESSO COMPLETO</h3>
+                    
+                    <div class="old-price" style="margin: 20px 0;">R$ 147,00</div>
+                    <div class="new-price" style="margin: 25px 0;">R$ 37<span style="font-size: 1.5rem;">,00</span></div>
+                    
+                    <div class="savings" style="margin: 20px 0;">
+                        ECONOMIZE R$ 110,00!<br>
+                        <span style="font-size: 1rem;">Pagamento único - sem mensalidades</span>
+                    </div>
+                    
+                    <div style="margin: 30px 0; text-align: left; color: white;">
+                        <p>✅ Assistente do Amor 24h no aplicativo<br>
+                        ✅ Guia Casamento Inabalável (R$ 197,00)<br>
+                        ✅ Suporte especializado<br>
+                        ✅ Acesso vitalício<br>
+                        ✅ Atualizações gratuitas</p>
+                    </div>
+                    
+                    <a href="https://go.pepperpay.com.br/pgnba" class="cta-button" style="font-size: 1.4rem; margin-top: 30px;">
+                        GARANTIR ACESSO POR R$ 37,00
+                    </a>
+                    
+                    <p style="font-size: 0.9rem; margin-top: 20px; opacity: 0.9; color: #fbbf24;">
+                        <strong>⚡ Oferta válida apenas hoje!</strong>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Guarantee -->
+        <div class="guarantee">
+            <h3>🛡️ Garantia de 30 dias - Risco Zero</h3>
+            <p>Se em 30 dias você não sentir que a Assistente do Amor está te ajudando a melhorar seu relacionamento, devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia.</p>
+            <p style="margin-top: 15px;"><strong>Você não tem nada a perder, apenas um relacionamento para salvar.</strong></p>
+        </div>
+
+        <!-- Urgency -->
+        <div class="section">
+            <h2 style="color: #dc2626;">⚠️ Por que você precisa decidir HOJE:</h2>
+            
+            <div style="background: #fef2f2; padding: 25px; border-radius: 15px; border-left: 5px solid #dc2626;">
+                <p><strong>1. Cada dia que passa, ele se afasta mais</strong> - Relacionamentos em crise têm um "ponto de não retorno". Não deixe chegar lá.</p>
+                
+                <p style="margin: 15px 0;"><strong>2. As vagas são limitadas</strong> - Para manter a qualidade do atendimento, aceitamos apenas 47 novas usuárias por mês.</p>
+                
+                <p><strong>3. O preço promocional acaba em breve</strong> - Este desconto especial é apenas para quem chegou através do diagnóstico personalizado.</p>
+                
+                <p style="margin-top: 15px; text-align: center; color: #dc2626; font-size: 1.2rem;">
+                    <strong>Você tem 72 horas para tomar esta decisão. Depois disso, pode ser tarde demais.</strong>
+                </p>
+            </div>
+        </div>
+
+        <!-- FAQ -->
+        <div class="section">
+            <h2>Dúvidas Frequentes:</h2>
+            
+            <div class="faq">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Como funciona a Assistente do Amor? É um robô?
+                    </div>
+                    <div class="faq-answer">
+                        A Assistente do Amor é uma inteligência artificial treinada especificamente para relacionamentos. Você acessa ela através do nosso aplicativo exclusivo - é só baixar e começar a conversar! Está disponível 24h e te dá conselhos personalizados baseados na sua situação específica. É como ter uma terapeuta no seu celular!
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        E se meu caso for muito específico?
+                    </div>
+                    <div class="faq-answer">
+                        A AA foi treinada com milhares de casos reais de relacionamento. Ela sabe lidar com ciúmes, traição, distância emocional, falta de intimidade, diferenças religiosas, problemas com família, e muito mais. Cada orientação é personalizada para SUA situação.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Ele vai descobrir que estou usando isso?
+                    </div>
+                    <div class="faq-answer">
+                        Absolutamente não. A Assistente do Amor é 100% confidencial no aplicativo. Você conversa quando quiser, onde quiser, como se fosse uma amiga. Ninguém precisa saber que você está buscando ajuda para melhorar seu relacionamento.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Realmente funciona para salvar casamentos em crise?
+                    </div>
+                    <div class="faq-answer">
+                        Sim! A diferença está em ter orientação no momento certo. Muitas mulheres cometem erros fatais quando estão emocionalmente abaladas. A AA te guia para não cometer esses erros e te mostra exatamente o que fazer em cada situação.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Posso usar em qualquer celular?
+                    </div>
+                    <div class="faq-answer">
+                        Sim! O aplicativo funciona em qualquer smartphone (Android ou iPhone). É fácil de baixar e usar, não precisa de conhecimento técnico. Após a compra, você recebe as instruções de acesso imediatamente.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Final CTA -->
+        <div class="final-cta">
+            <h2 style="margin-bottom: 30px;">Sua Última Chance de Salvar Seu Relacionamento</h2>
+            
+            <p style="font-size: 1.2rem; margin-bottom: 30px;">
+                Você tem duas escolhas agora:
+            </p>
+            
+            <div style="text-align: left; max-width: 600px; margin: 30px auto;">
+                <p><strong>ESCOLHA 1:</strong> Continuar lutando sozinha, cometendo os mesmos erros, vendo ele se afastar cada dia mais, até chegar o dia em que será tarde demais...</p>
+                
+                <p style="margin: 20px 0;"><strong>ESCOLHA 2:</strong> Ter ao seu lado uma orientação especializada 24h, que te guiará pelos próximos passos certos, evitará que você cometa erros fatais, e te dará forças para reconquistar o amor da sua vida.</p>
+            </div>
+            
+            <p style="font-size: 1.3rem; margin: 30px 0; color: #fbbf24;">
+                <strong>A escolha é sua. O momento é AGORA.</strong>
+            </p>
+            
+            <div style="margin: 40px 0;">
+                <a href="https://go.pepperpay.com.br/pgnba" class="cta-button" style="margin: 10px; font-size: 1.4rem; padding: 20px 50px;">
+                    SIM, QUERO SALVAR MEU RELACIONAMENTO
+                </a>
+            </div>
+            
+            <p style="font-size: 0.9rem; opacity: 0.9;">
+                ✅ Acesso imediato à Assistente do Amor no aplicativo<br>
+                ✅ Guia Casamento Inabalável de presente<br>
+                ✅ Garantia incondicional de 30 dias<br>
+                ✅ Suporte 24 horas por dia no aplicativo
+            </p>
+        </div>
+
+        <!-- Footer -->
+        <div style="text-align: center; padding: 40px 0; color: #6b7280;">
+            <p>© 2024 Assistente do Amor. Todos os direitos reservados.</p>
+            <p style="margin-top: 10px;">Desenvolvido com ❤️ para salvar relacionamentos</p>
+        </div>
+    </div>
+
+    <script>
+        function toggleFAQ(element) {
+            const answer = element.nextElementSibling;
+            const allAnswers = document.querySelectorAll('.faq-answer');
+            
+            // Close all other FAQs
+            allAnswers.forEach(item => {
+                if (item !== answer) {
+                    item.classList.remove('active');
+                }
+            });
+            
+            // Toggle current FAQ
+            answer.classList.toggle('active');
+        }
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all sections for animation
+        document.querySelectorAll('.section, .price-section, .final-cta').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(30px)';
+            section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(section);
+        });
+        
+        // Counter animation for urgency
+        function updateCounter() {
+            const now = new Date().getTime();
+            const endTime = now + (72 * 60 * 60 * 1000); // 72 hours from now
+            
+            function updateTime() {
+                const currentTime = new Date().getTime();
+                const timeLeft = endTime - currentTime;
+                
+                if (timeLeft > 0) {
+                    const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                    const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+                    const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+                    
+                    const timerElement = document.querySelector('.timer');
+                    if (timerElement && hours < 72) {
+                        timerElement.innerHTML = `⏰ Tempo restante para decidir: ${hours}h ${minutes}m ${seconds}s`;
+                    }
+                }
+                
+                setTimeout(updateTime, 1000);
+            }
+            
+            updateTime();
+        }
+        
+        // Start counter after page loads
+        window.addEventListener('load', updateCounter);
+    </script>
+</body>
+</html>
